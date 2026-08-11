@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Music Instrument Swapper</title>
+<link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+<header>
+  <h1>Music Instrument Swapper</h1>
+  <p class="sub">AI pipeline &mdash; <b>Analyse</b> the song (key, BPM, chords, instruments) &rarr; <b>Decode</b> stems to notes &rarr; <b>Convert</b> with 36 instruments</p>
+</header>
+
+<main>
+  <section id="upload-section" class="card">
+    <div id="dropzone" class="dropzone">
+      <p class="dz-title">Drop your song here</p>
+      <p class="dz-hint">MP3, WAV, M4A, FLAC &middot; up to a few minutes works best</p>
+      <input type="file" id="file-input" accept="audio/*" hidden>
+      <button id="pick-file-btn" class="btn">Choose file</button>
+      <button id="upload-btn" class="btn primary" disabled>Upload &amp; Process</button>
+    </div>
+    <label class="toggle">
+      <input type="checkbox" id="denoise-toggle" checked>
+      AI noise reduction (removes hiss/background noise before separation)
+    </label>
+    <p id="file-name" class="file-name"></p>
+    <p id="upload-error" class="error"></p>
+  </section>
+
+  <section id="progress-section" class="card" hidden>
+    <div class="spinner"></div>
+    <p id="progress-message" class="progress-message">Working...</p>
+    <p class="hint">CPU processing: a 3-minute song takes a few minutes. Keep this tab open.</p>
+  </section>
+
+  <section id="editor-section" class="card" hidden>
+    <div class="editor-head">
+      <h2>Choose instruments</h2>
+      <p class="hint">Each stem was transcribed to notes. Pick an instrument for each &mdash; or keep the original audio / mute it.</p>
+    </div>
+    <div id="stems"></div>
+    <div class="mix-bar">
+      <button id="mix-btn" class="btn primary">Render Mix</button>
+      <label class="toggle mix-toggle">
+        <input type="checkbox" id="master-toggle" checked>
+        Master (AI loudness + limiter)
+      </label>
+      <span id="mix-status" class="mix-status"></span>
+    </div>
+    <div id="result" hidden>
+      <h3>Your swapped mix</h3>
+      <audio id="result-audio" controls></audio>
+      <a id="result-download" class="btn" download>Download WAV</a>
+    </div>
+  </section>
+</main>
+
+<script src="/static/app.js"></script>
+</body>
+</html>

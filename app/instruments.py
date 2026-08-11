@@ -1,0 +1,43 @@
+INSTRUMENTS = [
+    {"id": "acoustic_grand_piano", "name": "Acoustic Grand Piano", "program": 0, "category": "Keys"},
+    {"id": "electric_piano", "name": "Electric Piano", "program": 4, "category": "Keys"},
+    {"id": "harpsichord", "name": "Harpsichord", "program": 6, "category": "Keys"},
+    {"id": "music_box", "name": "Music Box", "program": 10, "category": "Keys"},
+    {"id": "vibraphone", "name": "Vibraphone", "program": 11, "category": "Keys"},
+    {"id": "marimba", "name": "Marimba", "program": 12, "category": "Keys"},
+    {"id": "church_organ", "name": "Church Organ", "program": 19, "category": "Keys"},
+    {"id": "accordion", "name": "Accordion", "program": 21, "category": "Keys"},
+    {"id": "synth_lead", "name": "Synth Lead", "program": 80, "category": "Synth"},
+    {"id": "nylon_guitar", "name": "Nylon Guitar", "program": 24, "category": "Guitar"},
+    {"id": "steel_guitar", "name": "Steel Acoustic Guitar", "program": 25, "category": "Guitar"},
+    {"id": "clean_electric_guitar", "name": "Electric Guitar (Clean)", "program": 27, "category": "Guitar"},
+    {"id": "distortion_guitar", "name": "Electric Guitar (Distortion)", "program": 30, "category": "Guitar"},
+    {"id": "banjo", "name": "Banjo", "program": 105, "category": "Guitar"},
+    {"id": "sitar", "name": "Sitar", "program": 104, "category": "Guitar"},
+    {"id": "acoustic_bass", "name": "Acoustic Bass", "program": 32, "category": "Bass"},
+    {"id": "electric_bass", "name": "Electric Bass", "program": 33, "category": "Bass"},
+    {"id": "slap_bass", "name": "Slap Bass", "program": 36, "category": "Bass"},
+    {"id": "synth_bass", "name": "Synth Bass", "program": 38, "category": "Bass"},
+    {"id": "violin", "name": "Violin", "program": 40, "category": "Strings"},
+    {"id": "viola", "name": "Viola", "program": 41, "category": "Strings"},
+    {"id": "cello", "name": "Cello", "program": 42, "category": "Strings"},
+    {"id": "orchestral_harp", "name": "Orchestral Harp", "program": 46, "category": "Strings"},
+    {"id": "string_ensemble", "name": "String Ensemble", "program": 48, "category": "Strings"},
+    {"id": "trumpet", "name": "Trumpet", "program": 56, "category": "Brass"},
+    {"id": "trombone", "name": "Trombone", "program": 57, "category": "Brass"},
+    {"id": "french_horn", "name": "French Horn", "program": 60, "category": "Brass"},
+    {"id": "tuba", "name": "Tuba", "program": 58, "category": "Brass"},
+    {"id": "alto_sax", "name": "Alto Sax", "program": 65, "category": "Woodwind"},
+    {"id": "oboe", "name": "Oboe", "program": 68, "category": "Woodwind"},
+    {"id": "clarinet", "name": "Clarinet", "program": 71, "category": "Woodwind"},
+    {"id": "flute", "name": "Flute", "program": 73, "category": "Woodwind"},
+    {"id": "pan_flute", "name": "Pan Flute", "program": 75, "category": "Woodwind"},
+    {"id": "timpani", "name": "Timpani", "program": 47, "category": "Percussion"},
+    {"id": "steel_drums", "name": "Steel Drums", "program": 114, "category": "Percussion"},
+    {"id": "kalimba", "name": "Kalimba", "program": 108, "category": "Percussion"},
+]
+
+INSTRUMENT_BY_ID = {i["id"]: i for i in INSTRUMENTS}
+
+KEEP_ORIGINAL = {"id": "__keep__", "name": "Keep Original Audio", "program": None, "category": "Special"}
+MUTE = {"id": "__mute__", "name": "Mute", "program": None, "category": "Special"}

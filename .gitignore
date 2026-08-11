@@ -1,0 +1,7 @@
+.venv/
+__pycache__/
+*.pyc
+sessions/
+/assets/
+vendor/basic-pitch-torch/assets/*
+!vendor/basic-pitch-torch/assets/*.pth
